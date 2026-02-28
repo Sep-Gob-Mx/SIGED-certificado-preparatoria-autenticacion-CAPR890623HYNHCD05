@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CAPR890623HYNHCD05
+CAPR890623HYNHCD05
